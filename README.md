@@ -1,4 +1,6 @@
 # Horror-Game
+A first-person horror game made with Godot. You return to an old house to get your inheritance money, find the safe code while a killer patrols, and escape by car.
+
 ## Current Progress
 
 - [x] House environment and interior decoration
