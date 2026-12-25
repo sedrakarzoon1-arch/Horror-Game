@@ -9,9 +9,9 @@ A first-person horror game made with Godot. You return to an old house to get yo
 - [x] Pause menu
 - [x] Task/objective UI
 - [x] Interactive objects
-- [ ] Horror sound effects
-- [ ] Story and gameplay mechanics
-- [ ] Enemy AI
+- [x] Horror sound effects
+- [x] Story and gameplay mechanics
+- [x] Enemy AI
 
 ## Built With
 
